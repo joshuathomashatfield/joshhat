@@ -2,7 +2,7 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{tgtermes}
-\usepackage[hmargin=1in,top=0.96in,bottom=1in]{geometry}
+\usepackage[hmargin=1in,vmargin=0.75in]{geometry}
 \usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Joshua Hatfield -- Curriculum Vitae},pdfauthor={Joshua Hatfield}}
@@ -25,7 +25,7 @@
   \endgroup
 }
 \newcommand{\cvpublication}[3]{#1 #2 #3\par}
-\newcommand{\cvproject}[2]{\textit{#1}: #2\par}
+\newcommand{\cvproject}[2]{\begingroup\interlinepenalty=10000 \textit{#1}: #2\par\endgroup}
 \newenvironment{cvindented}{\par\begingroup\leftskip=36bp}{\par\endgroup}
 \newenvironment{cvbullets}{%
   \begin{list}{\textbullet}{%
@@ -69,9 +69,9 @@ Minor: Mathematics
 \end{cvindented}
 
 \cvsection{Work Experience}
-\cvrow{0bp}{360bp}{\textbf{Teaching Assistantship -- Colorado School of Mines}}{\textit{Aug 2026 -- Present}}
+\cvrow{0bp}{360bp}{\textbf{Teaching Assistant -- Colorado School of Mines}}{\textit{Aug -- Dec 2026}}
 \begin{cvbullets}
-  \item \textit{Provide} guidance for students at Mines in Operating Systems and Networking
+  \item \textit{Graded} assignments and held office hours to help students understand course material in Operating Systems and Networking.
 \end{cvbullets}
 \cvrow{0bp}{360bp}{\textbf{IT/Data Analyst -- Best Virginia Heating and Cooling LLC}}{\textit{Jan 2026 -- Present}}
 \begin{cvbullets}
@@ -101,6 +101,10 @@ Minor: Mathematics
 \end{cvbullets}
 
 \cvsection{Teaching \& Mentorship}
+\cvrow{0bp}{360bp}{\textbf{Guest Lecturer -- Colorado School of Mines}}{\textit{Fall 2026}}
+\begin{cvbullets}
+  \item \textit{Led} one Human-Centered AI class session on harms and biases in machine learning, combining a lecture with an interactive student activity.
+\end{cvbullets}
 \cvrow{0bp}{360bp}{\textbf{Teaching Assistant -- Marshall University}}{\textit{Aug -- Dec 2023}}
 \begin{cvbullets}
   \item \textit{Guided} 40+ students in algorithmic design, graded assignments, and supported course delivery in Data Structures and Algorithms.
@@ -108,6 +112,8 @@ Minor: Mathematics
 
 \cvsection{Publications \& Presentations}
 \begin{cvindented}
+\cvpublication{Ovi, J. A., Nourriz, S., Phan, L., Hatfield, J., Link, N., \& Smith, C. E.}{\textit{Understanding Spiritual Crisis and Peer Support in Online Communities.}}{Manuscript in preparation for submission to CSCW.}
+
 \cvpublication{Hatfield, J., Wahjudi P., Narman H., Chowdhury S., Alzarrad A. (2026)}{{\fontsize{12bp}{13.9bp}\selectfont\textit{State-Aware Adaptive Feedback and Performance Telemetry in Virtual Reality Industrial Maintenance Training}}\textit{.}}{Thesis at Marshall University for M.S. in Computer Science}
 
 \cvpublication{Hatfield J., Narman H., Chowhury S., Alzarrad A. (2026)}{\textit{State-Aware Adaptive Feedback in Virtual Reality for Safety-Critical Infrastructure Training.}}{Publication accepted at Global Humanitarian Technology Conference (GHTC).}
@@ -134,7 +140,6 @@ Minor: Mathematics
 \cvproject{Facial Recognition Attendance System}{Built real-time recognition and logging across multi-camera networks with OpenCV and Python.}
 \end{cvindented}
 
-\newpage
 \cvsection{Scholarships}
 {\fontsize{12bp}{13.9bp}\selectfont
 \cvrow{36bp}{396bp}{Logan County Charitable and Educational Foundation Grant}{2025}
